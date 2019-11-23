@@ -1,0 +1,1 @@
+[コードギアス](https://mdvpxvf5y33qpl.cdn.jp.idcfcloud.com/bc/images/shop/videsta/img/title/cgl/jacket.png)
